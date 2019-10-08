@@ -30,4 +30,7 @@ I want to build an ansible project that is able to configure and update my raspb
 - [x] reboot raspi (now it's accessible with new name)
 ---
 - [ ] write ansible kubernetes role:
-
+- [x] k8s - Clients
+- [x] k8s - Master
+- [x] kubernetes-dashboard
+- [] put it all together 
